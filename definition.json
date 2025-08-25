@@ -1,0 +1,22 @@
+{
+  "pluginId": "reachzero-actionbutton-global",
+  "isGlobal": true,
+  "extensions": [
+    {
+      "area": "ItemEditor",
+      "componentName": "ZeroActionButton",
+      "objectButton": {
+        "buttonLabel": {
+          "defaultLabel": "ReachZero Action Button",
+          "translations": {
+            "en": ""
+          }
+        },
+        "iconName": "News"
+      }
+    }
+  ],
+  "settings": {
+    "formName": "mytypeform"
+  }
+}
